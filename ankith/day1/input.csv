@@ -1,0 +1,6 @@
+id,name,email,is_active
+1,Aarav Sharma,Aarav.Sharma@Example.com,true
+2,Priya Nair, priya.nair@example.com ,1
+3,Rohan Gupta,rohan.gupta@example.com,false
+4,Sneha Iyer,sneha.iyer@example.com,yes
+5,Vikram Rao,vikram.rao@example.com,0

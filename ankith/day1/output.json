@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "name": "Aarav Sharma",
+    "email": "aarav.sharma@example.com",
+    "is_active": true
+  },
+  {
+    "id": 2,
+    "name": "Priya Nair",
+    "email": "priya.nair@example.com",
+    "is_active": true
+  },
+  {
+    "id": 3,
+    "name": "Rohan Gupta",
+    "email": "rohan.gupta@example.com",
+    "is_active": false
+  },
+  {
+    "id": 4,
+    "name": "Sneha Iyer",
+    "email": "sneha.iyer@example.com",
+    "is_active": true
+  },
+  {
+    "id": 5,
+    "name": "Vikram Rao",
+    "email": "vikram.rao@example.com",
+    "is_active": false
+  }
+]
