@@ -7,7 +7,7 @@ csv_path = Path("day01/docs.csv")
 
 with open(csv_path, newline="") as f:
     reader = csv.DictReader(f)
-    rows = list(reader)          # <- this line is what defines "rows"
+    rows = list(reader)     
 
 
 clean = []
@@ -41,7 +41,7 @@ for doc in clean:
     doc["uploaded_at"] = doc["uploaded_at"].isoformat()
 
 out_dir = Path("day01/out")
-out_dir.mkdir(exist_ok=True)          # create the folder if it doesn't exist
+out_dir.mkdir(exist_ok=True)
 
 with open(out_dir / "docs.json", "w") as f:
     json.dump(clean, f, indent=2)
