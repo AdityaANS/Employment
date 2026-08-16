@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "title": "Onboarding Handbook",
+    "category": "hr",
+    "pages": 42,
+    "uploaded_at": "2026-07-01",
+    "uploader": "priya"
+  },
+  {
+    "id": 2,
+    "title": "Q2 Financial Summary",
+    "category": "finance",
+    "pages": 17,
+    "uploaded_at": "2026-07-03",
+    "uploader": "marco"
+  },
+  {
+    "id": 3,
+    "title": "API Style Guide",
+    "category": "engineering",
+    "pages": 9,
+    "uploaded_at": "2026-07-05",
+    "uploader": "priya"
+  },
+  {
+    "id": 4,
+    "title": "Remote Work Policy",
+    "category": "hr",
+    "pages": 6,
+    "uploaded_at": "2026-07-08",
+    "uploader": "dana"
+  },
+  {
+    "id": 5,
+    "title": "Incident Runbook",
+    "category": "engineering",
+    "pages": 23,
+    "uploaded_at": "2026-07-11",
+    "uploader": "marco"
+  },
+  {
+    "id": 8,
+    "title": "Security Baseline",
+    "category": "engineering",
+    "pages": 31,
+    "uploaded_at": "2026-07-15",
+    "uploader": "dana"
+  },
+  {
+    "id": 9,
+    "title": "Benefits FAQ",
+    "category": "hr",
+    "pages": 14,
+    "uploaded_at": "2026-07-19",
+    "uploader": "priya"
+  },
+  {
+    "id": 11,
+    "title": "Postmortem 2026-06",
+    "category": "engineering",
+    "pages": 8,
+    "uploaded_at": "2026-07-25",
+    "uploader": "dana"
+  },
+  {
+    "id": 12,
+    "title": "Hiring Rubric",
+    "category": "hr",
+    "pages": 12,
+    "uploaded_at": "2026-07-28",
+    "uploader": "priya"
+  }
+]

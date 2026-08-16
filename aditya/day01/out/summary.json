@@ -1,0 +1,9 @@
+{
+  "total_docs": 9,
+  "skipped": 3,
+  "by_category": {
+    "hr": 4,
+    "finance": 1,
+    "engineering": 4
+  }
+}
